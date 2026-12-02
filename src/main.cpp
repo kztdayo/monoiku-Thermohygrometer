@@ -1,3 +1,4 @@
+// 2026/12/02
 #include <Arduino.h>
 #include <DHT.h>
 
@@ -183,7 +184,6 @@ void loop()
     {
         int displayValue = round(value);
 
-        // 2桁に収める（湿度100%は99で表示）
         if (displayValue < 0)  displayValue = 0;
         if (displayValue > 99) displayValue = 99;
 
