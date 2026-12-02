@@ -10,7 +10,6 @@ DHT dht(DHT_PIN, DHT_TYPE);
 
 const int SWITCH_PIN = 34;
 
-//
 //       A
 //      ---
 //   F |   | B
@@ -18,6 +17,15 @@ const int SWITCH_PIN = 34;
 //   E |   | C
 //      ---
 //       D
+
+//10 9 8 7 6
+// G F D A B
+//     P
+
+// 1 2 3 4 5
+// g E D C g
+// n       n
+// d       d
 
 
 const int segPins1[7] = {
